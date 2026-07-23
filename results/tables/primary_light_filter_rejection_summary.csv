@@ -1,0 +1,10 @@
+primary_rejection_reason,count
+exact_duplicate_triple,161
+relationship_too_long,134
+identical_start_and_end,97
+end_node_is_sentence_or_paragraph,13
+title_as_start_node,11
+generic_end_node,8
+generic_start_node,2
+start_node_is_sentence_or_paragraph,2
+empty_after_cleaning,1

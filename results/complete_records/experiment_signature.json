@@ -1,0 +1,357 @@
+{
+  "sha256": "17d50ed6eeaf127e69bbb87a458677b01d7522c7f261625791df0146964d567c",
+  "configuration": {
+    "dataset_sha256": "54d277e6458db30df4785ed6c900620931af9d0158ced928e2d8a092a5772aae",
+    "models": [
+      "gemma3:270m",
+      "qwen3:0.6b",
+      "smollm2:1.7b",
+      "qwen3:1.7b"
+    ],
+    "styles": [
+      "naive",
+      "engineered"
+    ],
+    "prompt_version": "smooth-free-relation-zero-shot-v1",
+    "primary_filter_version": "light-garbage-and-exact-dedup-v1",
+    "validation_version": "secondary-same-sentence-evidence-audit-v1",
+    "model_options": {
+      "temperature": 0,
+      "num_predict": 768,
+      "num_ctx": 8192
+    },
+    "free_text_relationships": true,
+    "relation_alias_patterns_for_secondary_audit": [
+      [
+        "uses_precursor",
+        [
+          "precursor",
+          "starting material",
+          "synthesi[sz]ed from",
+          "prepared from",
+          "derived from",
+          "built from"
+        ]
+      ],
+      [
+        "modified_with",
+        [
+          "modified",
+          "doped",
+          "functionalized",
+          "loaded",
+          "decorated",
+          "coated",
+          "activated",
+          "grafted",
+          "anchored",
+          "immobilized"
+        ]
+      ],
+      [
+        "composed_of",
+        [
+          "composed",
+          "consists?",
+          "contains?",
+          "comprises?",
+          "incorporates?",
+          "encapsulates?",
+          "component",
+          "constituted",
+          "built of",
+          "hybrid"
+        ]
+      ],
+      [
+        "detects",
+        [
+          "detect",
+          "sens(?:e|es|ed|ing|or)",
+          "determin",
+          "recogniz"
+        ]
+      ],
+      [
+        "adsorbs",
+        [
+          "adsorb",
+          "adsorption",
+          "uptake"
+        ]
+      ],
+      [
+        "captures",
+        [
+          "captur",
+          "sequestr"
+        ]
+      ],
+      [
+        "catalyzes",
+        [
+          "cataly",
+          "photocatal",
+          "electrocatal"
+        ]
+      ],
+      [
+        "emits",
+        [
+          "emit",
+          "emission",
+          "luminescen"
+        ]
+      ],
+      [
+        "quenches",
+        [
+          "quench"
+        ]
+      ],
+      [
+        "used_for",
+        [
+          "used for",
+          "applied for",
+          "application",
+          "employed for",
+          "utilized for"
+        ]
+      ],
+      [
+        "has_value",
+        [
+          "has value",
+          "value of",
+          "measured value",
+          "equals?",
+          "quantified as"
+        ]
+      ],
+      [
+        "has_property",
+        [
+          "has property",
+          "property",
+          "surface area",
+          "pore size",
+          "porosity",
+          "stability",
+          "selectivity",
+          "sensitivity",
+          "capacity",
+          "conductiv",
+          "quantum yield",
+          "fluorescen",
+          "performance",
+          "activity"
+        ]
+      ],
+      [
+        "improves",
+        [
+          "improv",
+          "enhanc",
+          "increas",
+          "promot",
+          "boost"
+        ]
+      ],
+      [
+        "compared_with",
+        [
+          "compar",
+          "versus",
+          "relative to",
+          "better than",
+          "higher than",
+          "lower than"
+        ]
+      ],
+      [
+        "exhibits",
+        [
+          "exhibit",
+          "display",
+          "demonstrat",
+          "show",
+          "possess"
+        ]
+      ],
+      [
+        "synthesized_by",
+        [
+          "synthesi[sz]",
+          "prepared",
+          "fabricat",
+          "assembled",
+          "constructed",
+          "produced",
+          "developed",
+          "formed via",
+          "obtained by"
+        ]
+      ]
+    ],
+    "relation_cues_for_secondary_audit": {
+      "synthesized_by": [
+        "\\bsynthesi[sz]",
+        "\\bprepared\\b",
+        "\\bfabricat",
+        "\\bassembled\\b",
+        "\\bconstructed\\b",
+        "\\bproduced\\b",
+        "\\bobtained\\b",
+        "\\bformed\\b"
+      ],
+      "uses_precursor": [
+        "\\bprecursor",
+        "\\bstarting material",
+        "\\bsynthesized from\\b",
+        "\\bprepared from\\b",
+        "\\bderived from\\b"
+      ],
+      "composed_of": [
+        "\\bcomposed\\b",
+        "\\bconsist",
+        "\\bcontain",
+        "\\bcompris",
+        "\\bhybrid",
+        "\\bcomponent",
+        "\\bincorporat",
+        "\\bencapsulat",
+        "\\bconstitut"
+      ],
+      "modified_with": [
+        "\\bmodified\\b",
+        "\\bdoped\\b",
+        "\\bfunctionalized\\b",
+        "\\bloaded\\b",
+        "\\bdecorated\\b",
+        "\\bcoated\\b",
+        "\\bactivated\\b",
+        "\\bgrafted\\b"
+      ],
+      "has_property": [
+        "\\bproperty\\b",
+        "\\bporosity\\b",
+        "\\bporous\\b",
+        "\\bconductiv",
+        "\\bfluorescen",
+        "\\bselectiv",
+        "\\bsensitiv",
+        "\\bstability\\b",
+        "\\bactivity\\b",
+        "\\bdurability\\b",
+        "\\bsurface area\\b",
+        "\\bcapacity\\b",
+        "\\bperformance\\b",
+        "\\bluminescen",
+        "\\bquantum yield\\b"
+      ],
+      "has_value": [
+        "\\d"
+      ],
+      "used_for": [
+        "\\bused for\\b",
+        "\\bapplication",
+        "\\bapplied for\\b",
+        "\\bemployed for\\b",
+        "\\butilized for\\b",
+        "\\bfor detection\\b",
+        "\\bfor sensing\\b",
+        "\\bfor adsorption\\b",
+        "\\bfor separation\\b",
+        "\\bfor determination\\b"
+      ],
+      "detects": [
+        "\\bdetect",
+        "\\bsens(?:e|es|ed|ing|or)",
+        "\\bdetermin",
+        "\\brecognition\\b"
+      ],
+      "adsorbs": [
+        "\\badsorb",
+        "\\badsorption\\b",
+        "\\buptake\\b"
+      ],
+      "captures": [
+        "\\bcaptur",
+        "\\bsequestr"
+      ],
+      "catalyzes": [
+        "\\bcataly",
+        "\\bphotocatal",
+        "\\belectrocatal"
+      ],
+      "emits": [
+        "\\bemit",
+        "\\bemission\\b",
+        "\\bluminescen"
+      ],
+      "quenches": [
+        "\\bquench"
+      ],
+      "exhibits": [
+        "\\bexhibit",
+        "\\bdisplay",
+        "\\bdemonstrat",
+        "\\bshowed\\b",
+        "\\bshows\\b",
+        "\\bpossess"
+      ],
+      "improves": [
+        "\\bimprov",
+        "\\benhanc",
+        "\\bincreas",
+        "\\bpromot",
+        "\\bboost"
+      ],
+      "compared_with": [
+        "\\bcompar",
+        "\\bversus\\b",
+        "\\bthan\\b",
+        "\\brelative to\\b"
+      ]
+    },
+    "schema": {
+      "type": "object",
+      "properties": {
+        "triples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "start_node": {
+                "type": "string"
+              },
+              "relationship": {
+                "type": "string"
+              },
+              "end_node": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "start_node",
+              "relationship",
+              "end_node"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 25
+        }
+      },
+      "required": [
+        "triples"
+      ],
+      "additionalProperties": false
+    },
+    "structured_decoding": true,
+    "model_input": "clean_abstract_without_title_sentence_numbers_or_examples",
+    "primary_scoring_stage": "lightly_cleaned_structural_triples",
+    "evidence_stage_role": "secondary_conservative_audit",
+    "expected_runs": 960
+  }
+}

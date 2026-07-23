@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-07-19 11:05:06",
+  "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
+  "logical_cpus": 2,
+  "ram_gb": 12.671,
+  "models": [
+    "gemma3:270m",
+    "qwen3:0.6b",
+    "smollm2:1.7b",
+    "qwen3:1.7b"
+  ],
+  "prompt_styles": [
+    "naive",
+    "engineered"
+  ],
+  "sample_count": 120,
+  "expected_inference_runs": 960,
+  "dataset_sha256": "54d277e6458db30df4785ed6c900620931af9d0158ced928e2d8a092a5772aae",
+  "experiment_sha256": "17d50ed6eeaf127e69bbb87a458677b01d7522c7f261625791df0146964d567c",
+  "selection_mode": "reused_existing_evaluation_file_then_authoritatively_reloaded",
+  "material_seeds": {
+    "MOF": 42,
+    "COF": 43,
+    "HOF": 44
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "semantic_thresholds": [
+    0.7,
+    0.75,
+    0.8,
+    0.85
+  ],
+  "primary_threshold": 0.75,
+  "bootstrap_iterations": 5000,
+  "bootstrap_seed": 20260719,
+  "structured_decoding": true,
+  "primary_filter": "light-garbage-and-exact-dedup-v1",
+  "primary_metric": "primary_whole_f1_t075",
+  "evidence_filter_secondary_only": "secondary-same-sentence-evidence-audit-v1"
+}

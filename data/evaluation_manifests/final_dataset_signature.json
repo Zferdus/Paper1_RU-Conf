@@ -1,0 +1,14 @@
+{
+  "sha256": "54d277e6458db30df4785ed6c900620931af9d0158ced928e2d8a092a5772aae",
+  "selection_mode": "reused_existing_evaluation_file_then_authoritatively_reloaded",
+  "sample_count": 120,
+  "distribution": {
+    "MOF": 40,
+    "COF": 40,
+    "HOF": 40
+  },
+  "frozen_file": "/content/drive/MyDrive/Paper1_KG_Colab_NewRun/kgfm_data/final_evaluation_frozen.json",
+  "audit_file": "/content/drive/MyDrive/Paper1_KG_Colab_NewRun/kgfm_data/final_dataset_audit.csv",
+  "replacement_file": "/content/drive/MyDrive/Paper1_KG_Colab_NewRun/kgfm_data/all_replacements_and_repairs.csv",
+  "cross_material_exact_abstract_overlap_count": 0
+}

@@ -1,0 +1,6 @@
+evidence_rejection_reason,count
+unsupported_relation_for_evidence_audit,3317
+nodes_not_in_same_sentence,837
+relationship_cue_absent,255
+synthesized_by_object_not_method,141
+uses_precursor_object_looks_like_method,1

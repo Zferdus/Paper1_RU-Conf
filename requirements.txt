@@ -1,0 +1,14 @@
+# Python dependencies for the corrected Paper 1 analysis pipeline.
+# Ollama is an external system dependency and is not installed by pip.
+# Google Colab with an NVIDIA T4 GPU is the recommended execution environment.
+
+requests>=2.31,<3
+numpy>=1.26,<3
+pandas>=2,<3
+scipy>=1.11,<2
+scikit-learn>=1.3,<2
+matplotlib>=3.7,<4
+openpyxl>=3.1,<4
+statsmodels>=0.14,<1
+psutil>=5.9,<8
+sentence-transformers>=3,<6
